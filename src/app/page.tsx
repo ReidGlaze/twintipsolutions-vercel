@@ -42,6 +42,7 @@ const shoulder: App = {
     ["Output", "Flexion and abduction, in degrees"],
     ["For", "Rotator cuff, frozen shoulder, post-surgery rehab"],
   ],
+  appStore: "https://apps.apple.com/us/app/shoulder-rehab-rom-tracker/id6832357568",
   googlePlay: "https://play.google.com/store/apps/details?id=com.twintipsolutions.shoulderrehab",
   website: "https://shoulderrehab.twintipsolutions.com",
 };
